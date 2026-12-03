@@ -1,18 +1,18 @@
 
 
-# ⚡ WhiteMean
+# ⚡ lata
 
 
 
 
-🎮 Minecraft Projects  
+🎮 minecraft e bla bla bla
 
 
 </div>
 
 ---
 
-# 🖥 About Me
+# 🖥 sobre mimm
 
 ```java
 Eu Adoro Minecraft
